@@ -22,6 +22,12 @@ it was fun to make it!
 8. 1 OSC
 9. And a couple smaller stuff.
 
+
+# Lapse Links:
+https://lapse.hackclub.com/timelapse/umFOTcrfzZMA
+https://lapse.hackclub.com/timelapse/Uo1Il6wtnXsy
+https://lapse.hackclub.com/timelapse/_JJ_iYu0ZHgE
+
 # What I will do next.
 
 start on PCB.
