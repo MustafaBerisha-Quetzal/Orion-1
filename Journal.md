@@ -24,9 +24,9 @@ it was fun to make it!
 
 
 # Lapse Links:
-https://lapse.hackclub.com/timelapse/umFOTcrfzZMA
-https://lapse.hackclub.com/timelapse/Uo1Il6wtnXsy
-https://lapse.hackclub.com/timelapse/_JJ_iYu0ZHgE
+1.https://lapse.hackclub.com/timelapse/umFOTcrfzZMA
+2.https://lapse.hackclub.com/timelapse/Uo1Il6wtnXsy
+3.https://lapse.hackclub.com/timelapse/_JJ_iYu0ZHgE
 
 # What I will do next.
 
