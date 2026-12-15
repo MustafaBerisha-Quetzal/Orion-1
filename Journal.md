@@ -53,7 +53,7 @@ I used wikimedia commons mostly
 
 Finish PCB
 
-Lapse links:
+# Lapse links:
 https://lapse.hackclub.com/timelapse/EsL-TK0f9w3Z
 https://lapse.hackclub.com/timelapse/g_hPOlR5ktTo
 https://lapse.hackclub.com/timelapse/oqMgZljcSNf1
