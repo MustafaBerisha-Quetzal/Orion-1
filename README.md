@@ -17,3 +17,10 @@ before I only made developer boards and stuff like that
 Since it's my first ever SbC, I wanted something a little easier,
 the chip has built in RAM and that makes me not have to route external ram chips.
 
+# Specs
+
+• CPU/DSP: Dual Cortex-A7 (1.2GHz)
+• RAM: 128MB DDR3
+• Media: 1080p decode
+• I/O: GbE, CAN, USB
+
