@@ -24,3 +24,12 @@ the chip has built in RAM and that makes me not have to route external ram chips
 • Media: 1080p decode
 • I/O: GbE, CAN, USB
 
+# How do I replicate this in real life for my own use?
+
+1. Download all assets from the assets folder
+2. Fabricate the PCB file
+3. order all component's from the BOM file
+4. solder the components on the PCB
+5. download or make your own firmware and install it thru the USB c port on the SBC
+6. Done
+
