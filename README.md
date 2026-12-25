@@ -60,4 +60,7 @@ here is the cutout so you are able to see some of the inside!:
 <img width="1410" height="2000" alt="743544360-03426058-c81d-4026-8c57-6b87579614b2" src="https://github.com/user-attachments/assets/9f5ef96b-1a16-4e6c-8df7-b7771e5e8680" />
 
 
+# Here is schematic:
 
+<img width="428" height="298" alt="image" src="https://github.com/user-attachments/assets/75b9fd3e-a203-469b-a3a0-630e2d74478c" />
+[ORION 1+ PDF SCHEMATIC.pdf](https://github.com/user-attachments/files/36847687/ORION.1%2B.PDF.SCHEMATIC.pdf)
